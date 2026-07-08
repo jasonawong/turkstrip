@@ -245,6 +245,8 @@ function renderDayRouteLink(day) {
 }
 
 function renderVilla(data) {
+  const visibleContacts = (data.contacts || []).filter((contact) => !isPhoneContact(contact));
+
   return `
     <section class="section" id="villa">
       <div class="section-inner">
@@ -253,7 +255,7 @@ function renderVilla(data) {
           <p>Sapphire Sunsets is the week anchor: pool, beach gear, kayaks, paddleboards, shaded patio, and quick access to Sapodilla Bay.</p>
         </div>
         <div class="contact-grid">
-          ${data.contacts.map(renderContact).join("")}
+          ${visibleContacts.map(renderContact).join("")}
         </div>
         <div class="guide-layout">
           <div class="guide-card">
@@ -282,6 +284,10 @@ function renderContact(contact) {
       ${value}
     </article>
   `;
+}
+
+function isPhoneContact(contact = {}) {
+  return contact.href?.startsWith("tel:");
 }
 
 function renderDetail(section) {
