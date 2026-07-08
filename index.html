@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Private Turks and Caicos trip hub.">
+    <title>Wong Turks &amp; Caicos 2026</title>
+    <link rel="preload" href="assets/hero-sapodilla.webp" as="image">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="encrypted-trip.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main id="unlockScreen" class="unlock-screen">
+      <div class="unlock-visual" aria-hidden="true"></div>
+      <section class="unlock-panel" aria-labelledby="unlockTitle">
+        <p class="eyebrow">Private trip hub</p>
+        <h1 id="unlockTitle">Wong Turks &amp; Caicos 2026</h1>
+        <p class="unlock-copy">Sapodilla Bay, Providenciales</p>
+        <form id="unlockForm" class="unlock-form" autocomplete="off">
+          <label for="tripPassword">Trip password</label>
+          <div class="password-row">
+            <input id="tripPassword" name="tripPassword" type="password" autocomplete="current-password" required>
+            <button type="submit">Unlock</button>
+          </div>
+          <p id="unlockError" class="form-error" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <div id="app" class="app-shell" hidden></div>
+  </body>
+</html>
