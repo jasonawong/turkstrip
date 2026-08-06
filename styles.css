@@ -73,7 +73,7 @@ a {
   z-index: -2;
   background:
     linear-gradient(90deg, rgba(9, 53, 62, 0.82) 0%, rgba(9, 53, 62, 0.48) 44%, rgba(9, 53, 62, 0.18) 100%),
-    url("assets/hero-sapodilla.webp") center / cover no-repeat;
+    url("assets/hero-sapodilla.jpg") center / cover no-repeat;
 }
 
 .unlock-visual::after {
@@ -208,7 +208,7 @@ a {
   background:
     linear-gradient(90deg, rgba(7, 44, 51, 0.82), rgba(7, 44, 51, 0.28) 56%, rgba(7, 44, 51, 0.05)),
     linear-gradient(0deg, rgba(7, 44, 51, 0.68), rgba(7, 44, 51, 0) 44%),
-    url("assets/hero-sapodilla.webp") center / cover no-repeat;
+    url("assets/hero-sapodilla.jpg") center / cover no-repeat;
 }
 
 .hero::after {
